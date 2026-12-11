@@ -27,12 +27,6 @@ COE_openMP_project/
 * **`data_sets/`**: The program reads graph files directly from this directory. If the folder or the selected dataset file is missing, the program will exit with an error.
 * **`output/`**: The program appends execution times (in seconds) to `.txt` files inside this directory. **This folder must be created manually before running the program**, otherwise the results will fail to save.
 
-## Input File Format
-
-Graph files placed in `data_sets/` should follow this format:
-* Lines starting with `#` are treated as comments and skipped.
-* The first non-comment line must contain `<number_of_nodes> <number_of_edges>`.
-* Subsequent lines represent directed edges as `<source_node> <destination_node>` (0-indexed).
 
 ## Algorithm Parameters
 
