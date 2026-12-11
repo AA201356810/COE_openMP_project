@@ -1,6 +1,3 @@
-# OpenMP PageRank Implementation & Benchmark
-
-A C++23 implementation of the PageRank algorithm designed to benchmark and compare serial execution against OpenMP parallelization using both **static** and **dynamic** scheduling. The implementation supports dangling nodes and tracks convergence using a maximum rank difference tolerance.
 
 ## Project Structure
 
